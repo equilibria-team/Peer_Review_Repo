@@ -80,18 +80,3 @@ Schematic PDF: [`../Schematic_pdfs/Initial_LoadCell_Circuit.pdf`](../Schematic_p
 - Custom rules in the `.kicad_dru` file enforce extra clearance around analog tracks and on the clock net.
 - The silkscreen carries the JLCPCB order-number placeholder, so the board is intended for JLCPCB fabrication.
 
-## Opening in KiCad
-
-The library tables (`fp-lib-table`) contain absolute paths to folders on the original author's computer. Footprints are embedded in the PCB, so the board opens, but KiCad may warn about missing libraries. To fix, either remove the stale entries or point them at [`libs/`](libs/) under *Preferences → Manage Footprint Libraries*.
-
-## Open items for reviewers
-
-These were noticed while documenting the folder and have not been resolved here.
-
-- **MCU naming.** The MCU sheet title and PCB silkscreen say nRF54L15, but the part on the sheet is the Ebyte E73-2G4M08S1C module, and the schematic notes on that sheet describe it as nRF52840-based. Confirm which is intended and make the labels match.
-- **BOM is out of date.** `Initial_LoadCell_Circuit.csv` is byte-identical to the one in the V6.0 ESP32 folder and lists parts that are not in this schematic (NORA-B206-00B, TPS63900). Regenerate it from the current schematic before ordering.
-- **Load-cell resistance.** Earlier docs quoted 530 Ω cells; the Power sheet notes size the excitation current for about 730 Ω. Confirm the actual cell resistance.
-- **Thermistor count.** Earlier docs mentioned four NTCs; the schematic has one (TH1).
-- **Silkscreen revision.** The board logo reads "Rev A" while the folder is V6.1.
-- **Unused files.** `nRF_Module.kicad_sch` and `libs/NORA-B206-00B*` belong to the earlier NORA-B206 design and are not referenced by the top-level sheet.
-- **Backups in the repo.** The two `_restore_backup_*` folders are KiCad snapshots and can be removed, ideally with a `.gitignore` entry.
