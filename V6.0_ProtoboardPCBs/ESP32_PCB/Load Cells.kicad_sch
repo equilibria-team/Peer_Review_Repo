@@ -632,6 +632,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "2) INPUT RC FILTER (each channel)\n R = 470R in each leg, C_diff = 10 nF across the pair, C_cm = 1 nF from each leg to GND\n Differential pole = 1 / (2 pi x 940R x 10.5 nF) = 16.1 kHz\n Common-mode pole = 1 / (2 pi x 470R x 1 nF) = 339 kHz\n C_diff = 10 x C_cm, so a mismatch in the 1 nF caps adds little differential error\n The bridge signal is near DC (80 SPS), so the filter only removes RF and switching noise"
+		(exclude_from_sim no)
+		(at 29.464 128.27 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "971682b2-5797-4ad5-9cb6-4723c514bb80")
+	)
+	(text "1) LOAD-CELL CONNECTORS J2-J5 (4-wire bridge)\n Pin 1 E+ excitation AVDD,  2 S+ signal  3 E- = GND  4 S- signal\n Cell A: J2 -> AIN0 -> U12 (HX_DOUT1)    Cell B: J3 -> AIN1 -> U13 (HX_DOUT2)\n Cell C: J4 -> AIN2 -> U10 (HX_DOUT3)    Cell D: J5 -> AIN3 -> U11 (HX_DOUT4)"
+		(exclude_from_sim no)
+		(at 27.94 114.046 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "da302903-cc05-4e0b-8765-292af066b302")
+	)
 	(text_box "Load Cell D"
 		(exclude_from_sim no)
 		(at 125.73 71.12 0)
@@ -1712,7 +1734,7 @@
 		)
 		(uuid "fe13ad83-3bc9-4b20-8beb-b72c85f43776")
 	)
-	(global_label "AVDD1"
+	(global_label "AVDD"
 		(shape input)
 		(at 147.32 80.01 0)
 		(fields_autoplaced yes)
@@ -1724,7 +1746,7 @@
 		)
 		(uuid "358b2ec6-8ff0-47af-af37-0df07866b49d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.2319 80.01 0)
+			(at 155.0224 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1736,7 +1758,7 @@
 			)
 		)
 	)
-	(global_label "AVDD1"
+	(global_label "AVDD"
 		(shape input)
 		(at 46.99 35.56 0)
 		(fields_autoplaced yes)
@@ -1748,7 +1770,7 @@
 		)
 		(uuid "81538db4-668d-473d-b5d8-4dd36c241dc3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.9019 35.56 0)
+			(at 54.6924 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1760,7 +1782,7 @@
 			)
 		)
 	)
-	(global_label "AVDD1"
+	(global_label "AVDD"
 		(shape input)
 		(at 147.32 35.56 0)
 		(fields_autoplaced yes)
@@ -1772,7 +1794,7 @@
 		)
 		(uuid "82972605-5ac1-4a90-8d68-7f9c1779ccf4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.2319 35.56 0)
+			(at 155.0224 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1784,7 +1806,7 @@
 			)
 		)
 	)
-	(global_label "AVDD1"
+	(global_label "AVDD"
 		(shape input)
 		(at 48.26 80.01 0)
 		(fields_autoplaced yes)
@@ -1796,7 +1818,7 @@
 		)
 		(uuid "9166997c-7580-4ee9-82fa-faea6356a3ab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.1719 80.01 0)
+			(at 55.9624 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

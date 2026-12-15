@@ -3102,6 +3102,17 @@
 		)
 		(uuid "48b18407-3839-4464-afd8-e7a952eebb1f")
 	)
+	(text "3) PIN PLAN (module pin number in brackets)\n HX711: HX_SCK IO6 (6) | HX_DOUT1 IO4 (4) | DOUT2 IO5 (5) | DOUT3 IO7 (7) | DOUT4 IO15 (8)\n SPI bus: SPI_SCK IO12 (20) via R2 33R | SPI_MOSI IO11 (19) | FLASH_MISO IO13 (21)\n    FLASH_CS IO14 (22) | LCD_CS IO10 (18) | LCD_DC IO47 (24) | LCD_RST IO48 (25)\n    IO10-IO13 are the FSPI IO_MUX pins, so the bus can run at full SPI speed\n LCD_BL IO38 (31), PWM dimming | LED_STATUS IO39 (32) -> D1 on the Power sheet\n I2C: I2C_SDA IO41 (34) | I2C_SCL IO42 (35) | RTC_INT IO2 (38)\n Analog: BAT_LEVEL IO9 (17) = ADC1_CH8 (ADC1 keeps working with Wi-Fi on)\n Wake: PIEZO_WAKE IO21 (23), RTC_INT IO2, MODE_SW IO1 (39) are RTC GPIOs,\n    so they can wake the chip from deep sleep (ext0 / ext1)\n UART0: TXD0 (37), RXD0 (36). Strapping pins: IO0 = BOOT; IO3, IO45, IO46 left open\n Spare: IO8, IO16, IO17, IO18, IO40 (IO35-IO37 only on modules without octal PSRAM)"
+		(exclude_from_sim no)
+		(at 114.808 138.176 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "50203a4c-c5f4-411a-b9ed-fe59388e3c3c")
+	)
 	(text "Mode Switch & Reset Button\n"
 		(exclude_from_sim no)
 		(at 164.338 64.77 0)
@@ -3112,16 +3123,27 @@
 		)
 		(uuid "95c437ff-970e-49b5-9a11-dfe33c440b35")
 	)
-	(text "U5 NORA-B206 (nRF54L15 module): MCU + Bluetooth LE radio + antenna\n32 MHz crystal and RF match are inside. VCC 1.7-3.6 V from 3V3_D.\nDecoupling: C33 4.7 uF bulk + C34, C35 100 nF at VCC pad A7\nPin plan:\n Port 0 (wake-capable): MODE_SW P0.00, PIEZO_WAKE P0.01, I2C_SDA P0.02,\n   I2C_SCL P0.03, RTC_INT P0.04\n Port 1: ADC SPI (SCLK P1.08, MOSI P1.09, MISO P1.10, CS P1.07), DRDY P1.14,\n   CLK_PWM P1.12, BAT_LEVEL P1.11/AIN4, TH_AIN P1.06/AIN2, UART P1.04/P1.05\n Port 2 (fast SPI): LCD + flash bus, LDOA_EN P2.08, ADC_SYNC P2.09, LED_STAT P2.10\nPCB: keep copper on all layers out of the antenna end of the module"
+	(text "4) PIEZO WAKE, MODE SWITCH, LED\n- J11 piezo: R30 1M bleed to GND, R31 100k series, D6 BAT54S clamp to 3V3_D / GND.\n  A 50 V spike gives (50 - 3.6) / 100k = 0.46 mA into the clamp.\n  Firmware: input, no pull, wake on high level\n- J12 mode switch (SPDT: ends 3V3_D / GND, common MODE_SW): the pin is always\n  driven, so disable the internal pull\n- D5 + R32 470R would draw (3.3 - 2.0) / 470 = 2.8 mA, but see review (a)"
 		(exclude_from_sim no)
-		(at 149.352 122.682 0)
+		(at 22.86 175.7 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.1 1.1)
 			)
-			(justify left)
+			(justify left top)
 		)
-		(uuid "a02f2da5-80ce-472b-93ce-42d64a705700")
+		(uuid "ae443abe-d4f7-4b1d-85bb-96627b0cc745")
+	)
+	(text "2) PROGRAMMING HEADER J1\n 1 3V3_D  2 TXD0  3 RXD0  4 ESP_EN  5 ESP_BOOT  6 GND\n- Use a 3.3 V USB-UART adapter: adapter RX <- TXD0, adapter TX -> RXD0\n- EN and BOOT on the header allow auto-reset into the bootloader from an adapter\n  with DTR/RTS reset circuitry; otherwise use SW1 + SW3 by hand\n- Power the board from the batteries while programming\n- USB D-/D+ (IO19 / IO20) are not connected, so native USB programming is unavailable"
+		(exclude_from_sim no)
+		(at 26.67 138.938 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "b0720755-28e0-49ed-b370-c2126d13ea13")
 	)
 	(text "SWD Header\n"
 		(exclude_from_sim no)
@@ -3132,6 +3154,17 @@
 			)
 		)
 		(uuid "d7337646-59a3-4e5e-b10f-de2b9e0c9f57")
+	)
+	(text "1) U1 ESP32-S3-WROOM-1: dual-core MCU + Wi-Fi + BLE, internal flash, PCB antenna\n- 3V3 (pin 2) on 3V3_D; C43 22 uF + C44 100 nF next to the module\n- EN (ESP_EN): R40 10k pull-up + C50 100 nF power-up delay; SW3 to GND = RESET\n- IO0 (ESP_BOOT): R39 10k pull-up, SW1 to GND. Hold BOOT and tap RESET to\n  enter the serial bootloader\n- PCB: keep copper on all layers out from under and beside the antenna end"
+		(exclude_from_sim no)
+		(at 149.352 114.808 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "e2c8ad00-7662-4823-ac8f-d6ea7297ef91")
 	)
 	(text "Piezoelectric Wake\n"
 		(exclude_from_sim no)

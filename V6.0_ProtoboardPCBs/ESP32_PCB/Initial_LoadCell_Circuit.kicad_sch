@@ -440,7 +440,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2e3be321-3fa6-4ae1-a597-28bc9960df70")
-		(property "Sheetname" "adc"
+		(property "Sheetname" "HX711_ADCs"
 			(at 162.56 97.7134 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -772,7 +772,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "de732a99-3766-4548-83f4-735cbc28767b")
-		(property "Sheetname" "nRF Module"
+		(property "Sheetname" "ESP32_MCU"
 			(at 116.84 46.2784 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1972,6 +1972,39 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "1) BATTERY INPUT (J7, 4xAA)\n- F1 fuse, then Q1 AO3401A P-FET for reverse-battery protection,\n  gate held at GND by R3 100k: correct polarity -> FET on,\n  reversed pack -> FET off, nothing downstream sees -V\n- R4 2M / R5 1M divider: BAT_LEVEL = V_BAT / 3\n  6.6 V -> 2.20 V | 6.0 V -> 2.00 V | 4.0 V -> 1.33 V\n  Draws 2.0 uA from V_BATTERY even with SW2 off (before the switch)\n- C1 100 nF holds the 667k source for the ESP32 ADC:\n  tau = 667k x 100 nF = 67 ms -> sample no faster than ~1/s\n- Firmware: BAT_LEVEL on IO9 (ADC1_CH8, works with Wi-Fi on),\n  12 dB attenuation; V_BAT = 3 x reading"
+		(exclude_from_sim no)
+		(at 39.116 162.56 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "0c4be77c-85d2-47a2-9e27-f40461601642")
+	)
+	(text "2) POWER SWITCH AND STATUS LED\n- SW2A: V_BATTERY -> VBAT_SW when ON, pin 1 to GND when OFF\n- D1 status LED, driven by the ESP32 (LED_STATUS = IO39) via R38:\n  (3.3 V - 2.0 V) / 4.7k = ~0.28 mA (Vf assumed 2.0 V)"
+		(exclude_from_sim no)
+		(at 129.54 150.876 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "5ab2edc0-fafc-47be-8516-3aebd3a04a1f")
+	)
+	(text "3) 3.3 V LDO (U2 MIC5219-3.3, 500 mA)\n- C3 10 uF + C40 1 uF at IN, C41 22 uF at OUT, C42 470 pF on BP\n- 3V3_D feeds the ESP32, RTC, flash and LCD; FB1 + C48 10 uF\n  filter it into 3V3_ADC_D so Wi-Fi current spikes stay out of\n  the HX711 supply\n- Linear regulator: P = (V_BAT - 3.3 V) x I_load. Wi-Fi TX peaks\n  are a few hundred mA: at 6.6 V and 250 mA average,\n  P = 0.83 W, too much for SOT-23-5 (calculation C-13)"
+		(exclude_from_sim no)
+		(at 178.562 46.482 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "cc991bff-ff3a-4e46-bc94-55a9aa419127")
+	)
 	(text_box "Battery Input\n"
 		(exclude_from_sim no)
 		(at 39.37 99.06 0)
@@ -2103,10 +2136,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd1e7b69-40f2-47bc-89fe-97b23cee40cb")
-	)
-	(no_connect
-		(at 77.47 64.77)
-		(uuid "6799541c-eda1-4f41-b93c-6c3dc4891b86")
 	)
 	(wire
 		(pts
@@ -2497,6 +2526,16 @@
 			(justify left bottom)
 		)
 		(uuid "b7fa89e8-6122-48bf-81b6-851f3842eaf6")
+	)
+	(label "VBAT_SW"
+		(at 77.47 64.77 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d2f47009-4c83-4db5-b309-51e455776f7a")
 	)
 	(label "V_BATTERY"
 		(at 146.05 109.22 180)
@@ -3127,10 +3166,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2ec7e065-e257-49f5-9320-7e6feb67ef2a")
 		(property "Reference" "C40"
-			(at 72.39 73.6599 0)
+			(at 72.39 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3141,7 +3179,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 72.39 76.1999 0)
+			(at 72.39 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
