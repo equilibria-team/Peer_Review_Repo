@@ -1,77 +1,59 @@
 # Peer Review Repository
 
-## Purpose
+Central place for Team Equilibria's hardware designs and supporting documentation, shared so teammates and reviewers can look at current work and give feedback while it is still in progress.
 
-Welcome to the Peer Review Repository!
+The project is a portable, battery-powered, wireless weighing system: four load cells read by a 24-bit ADC (ADS131M04) and a Nordic-based MCU module, powered from 4×AA cells.
 
-This repository serves as a central location for sharing ongoing project designs, technical documentation, and development work across different engineering disciplines.
+## Repository layout
 
-The primary goal is to facilitate collaborative development by making current project files accessible to team members and reviewers. Feedback, suggestions, and potential improvements are encouraged throughout the development process.
+| Folder | Contents |
+|---|---|
+| [`V6.1_PCBs/`](V6.1_PCBs/) | **Current design.** Main (load-cell) board and battery board, KiCad 10 projects, schematic PDFs and block diagrams |
+| [`V6.0_ProtoboardPCBs/`](V6.0_ProtoboardPCBs/) | Earlier prototyping boards: ESP32 + HX711 board and the ADS131M04 breadboard breakout |
+| [`Documentation/`](Documentation/) | Full schematic and PCB documentation PDFs for each board, plus system block diagrams |
+| [`Review_Notes/`](Review_Notes/) | Peer review feedback |
 
-Whether contributing hardware designs, software implementations, firmware, system architecture, or supporting documentation, this repository provides a shared space for collaboration and technical review.
+```text
+Peer_Review_Repo/
+├── Documentation/
+│   ├── Block_Diagrams/
+│   └── *_Documentation_Full.pdf
+├── Review_Notes/
+├── V6.0_ProtoboardPCBs/
+│   ├── ADC_BreakoutBoard/
+│   ├── ESP32_PCB/
+│   └── Schematic_pdfs/
+└── V6.1_PCBs/
+    ├── Battery_Board_PCB/
+    ├── Main_PCB/
+    ├── Schematic_pdfs/
+    └── docs/
+```
 
----
+Software and firmware are not in this repository yet.
 
-## Repository Overview
+## Where to start
 
-The repository is organized into sections based on current project contributions. These may expand as development progresses and additional teams contribute.
+1. Read the [block diagrams](Documentation/Block_Diagrams/) for the system overview.
+2. Skim the PDFs in [`Documentation/`](Documentation/) for schematics and layout without opening KiCad.
+3. Open the KiCad projects in [`V6.1_PCBs/`](V6.1_PCBs/) for the full design.
 
-### 1. Main PCBs
+## Opening the designs
 
-Contains the primary PCB designs and hardware architectures currently under development.
+```bash
+git clone https://github.com/equilibria-team/Peer_Review_Repo.git
+```
 
-**What to review:**
+Open the `.kicad_pro` file inside the board folder with **KiCad 10**. Each board folder has its own README listing its files and anything to watch for.
+
+## What to review
+
 - Schematic architecture and component selection
-- Power management and regulator configurations
+- Power management and regulator configuration
 - MCU and peripheral interfacing
-- PCB layout, routing, and signal integrity
+- PCB layout, routing and signal integrity
 - Manufacturability and reliability
 
-### 2. Block Diagrams
+## Feedback
 
-Contains system-level diagrams illustrating the overall architecture and interactions between different subsystems.
-
-These diagrams provide an overview of:
-- System architecture and subsystem integration
-- Signal flow and communication interfaces
-- Power management and distribution
-- Hardware and peripheral connections
-
-### 3. Protoboards
-
-Contains preliminary hardware designs developed for prototyping and testing, including:
-
-- **ESP32 Main Board:** ESP32-based circuit integrating HX711 load-cell amplifier modules for weight measurement and data acquisition.
-- **ADS131M04 Breakout Board:** Custom breakout PCB for the ADS131M04 24-bit, 4-channel ADC.
-
-These boards support early-stage hardware validation and testing.
-
-### 4. Software & Firmware
-
-A space for future software and firmware contributions, including source code, implementations, documentation, and associated development work.
-
----
-
-## Accessing the Designs & Project Files
-
-Files are maintained in their respective folders within this repository.
-
-To access and review the materials:
-
-1. Clone this repository:
-
-   ```bash
-   git clone <repository-url>
-   ```
-
-2. Navigate to the folder corresponding to the project or design you would like to review.
-
-3. Open the files using the appropriate development environment (e.g., KiCad, VS Code, or other relevant tools).
-
-4. Refer to supporting documentation and block diagrams for additional project context.
-
----
-
-## Feedback & Design Review
-
-Feedback is welcome across all aspects of project development, THANK YOU FOR YOUR HELP!!
+Write up feedback in [`Review_Notes/`](Review_Notes/), or open a GitHub Issue or Pull Request. Thank you for your help!

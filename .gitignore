@@ -1,0 +1,11 @@
+# KiCad auto-generated files
+_restore_backup_*/
+*-backups/
+_autosave-*
+~*.lck
+fp-info-cache
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db

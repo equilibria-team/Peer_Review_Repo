@@ -1,125 +1,92 @@
-# PCB Design Repository
+# V6.1 PCBs
 
-This repository contains the PCB designs and associated hardware files for the project. It serves as a central location for PCB development, design reviews, collaboration, and version control.
+Current revision of the weighing-system hardware: a main board with the load-cell front end, MCU and peripherals, and a separate battery board. All projects are KiCad 10.
 
-To access the designs, clone this repository and open the corresponding KiCad project (`.kicad_pro`) in KiCad.
-
-## Project Overview
-
-The project involves developing a portable, battery-powered, wireless weighing system using four load cells and a Nordic microcontroller.
-
-The system integrates precision analog signal acquisition, digital processing, temperature monitoring, and power management into a compact PCB architecture. The primary objective is to accurately collect and process weight measurements while supporting low-power operation and wireless communication.
-
-### Main Components
-
-| Component | Description |
+| Folder | Contents |
 |---|---|
-| **MCU** | Nordic nRF54L15 – BLE-enabled microcontroller |
-| **ADC** | ADS131M04 – 24-bit, 4-channel simultaneous sampling ADC |
-| **Load Cells** | Four 530 Ω load cells, positioned at each corner |
-| **Analog Front-End** | Four RC anti-aliasing filters for load-cell signal conditioning |
-| **Power Management** | 3.3 V digital rail, 3.0 V analog rail, and 2.0 V load-cell excitation rail |
-| **Temperature Sensors** | Four NTC thermistors for temperature monitoring and compensation |
-| **Display** | LCD interface using SPI |
-| **RTC** | Optional external real-time clock using I2C |
-| **Battery Monitoring** | Voltage divider circuit for battery-level measurement |
-| **User Interface** | Reset/pairing button, external mode switch, and piezoelectric wake input |
+| [`Main_PCB/`](Main_PCB/) | Main board: load cells, ADC, MCU module, power rails, display, RTC, flash |
+| [`Battery_Board_PCB/`](Battery_Board_PCB/) | 4×AA input board: reverse-polarity protection, power switch, battery-level divider |
+| [`Schematic_pdfs/`](Schematic_pdfs/) | PDF exports of both schematics |
+| [`docs/`](docs/) | Images used by this README |
 
-## System Architecture
+For printable documentation of each board see [`../Documentation/`](../Documentation/).
 
-The hardware architecture is divided into three main subsystems:
+## Project overview
 
-### 1. Analog Front-End & Data Acquisition
+A portable, battery-powered, wireless weighing system using four load cells and a Nordic MCU module. It combines precision analog acquisition, digital processing, temperature monitoring and power management. The goal is accurate weight measurement with low-power operation and wireless communication.
 
-The system uses four load cells, positioned at each corner, to collect weight measurements.
+### Main components
 
-- Each load cell provides a differential analog output.
-- Four RC anti-aliasing filters condition the signals before they reach the ADC.
-- The ADS131M04 provides 24-bit, four-channel analog-to-digital conversion.
-- The ADC communicates with the nRF54L15 through SPI.
-- An external oscillator provides the ADC clock.
+| Function | Part / description |
+|---|---|
+| MCU | Nordic MCU on an Ebyte E73-2G4M08S1C module (BLE, onboard antenna) |
+| ADC | ADS131M04: 24-bit, 4-channel, simultaneous sampling |
+| Load cells | Four, one at each corner, each with its own RC anti-aliasing filter |
+| ADC clock | 8 MHz from the MCU PWM output; footprint for an optional 8.192 MHz oscillator (not populated) |
+| Power | 3.3 V digital rail, 3.0 V analog rail, 2.048 V load-cell excitation reference |
+| Temperature | NTC thermistor (TH1) for drift compensation |
+| Display | 2" SPI LCD (ST7789) on an 8-pin header |
+| RTC | RV-3028-C7 on I2C |
+| Storage | MX25R3235F 32 Mbit SPI NOR flash |
+| Battery monitoring | Divider on the battery board (V_BAT / 3) read by the MCU |
+| User interface | Reset button, external mode switch, status LED, piezo wake input |
 
-The analog front-end is powered by a dedicated 3.0 V analog supply to support low-noise signal acquisition.
+## System architecture
 
-### 2. Microcontroller & Digital Interfaces
+### 1. Analog front end and data acquisition
 
-The Nordic nRF54L15 acts as the central processing unit of the system.
+- Each load cell gives a differential output.
+- A differential and common-mode RC filter conditions each channel before the ADC.
+- The ADS131M04 digitises all four channels simultaneously and talks to the MCU over SPI.
+- The ADC and bridge excitation run from dedicated, switchable analog supplies for low noise.
 
-It interfaces with the various hardware peripherals and manages data acquisition, processing, communication, and system operation.
+### 2. MCU and digital interfaces
 
-Key interfaces include:
+The MCU manages acquisition, processing, communication and system operation.
 
-- **SPI:** Communication with the ADS131M04 ADC and LCD.
-- **I2C:** Communication with the optional external RTC.
-- **GPIO:** User inputs, status LED, ADC control, and wake functionality.
-- **SAADC:** Battery voltage and temperature monitoring.
-- **BLE:** Wireless communication.
+- **SPI:** ADC, LCD and flash
+- **I2C:** RTC
+- **GPIO:** user inputs, status LED, ADC control, regulator enable, wake
+- **ADC input:** battery voltage and board temperature
+- **BLE:** wireless communication
 
-### 3. Power Management & Battery
+### 3. Power management and battery
 
-The system is powered by a battery input and incorporates separate digital and analog power domains.
+- **3.3 V digital rail:** MCU and digital peripherals
+- **3.0 V analog rail:** low-noise supply for the ADC analog section and thermistor, switched by the MCU (`LDOA_EN`)
+- **2.048 V excitation:** precision reference supplying the load-cell bridges, switched with the analog rail
+- **Battery monitoring:** divider on the battery board feeding `BAT_LEVEL`
+- **Low power:** the analog domain is off by default and only enabled while measuring
 
-The power architecture includes:
+Separate analog and digital domains reduce noise coupling and improve measurement quality.
 
-- **3.3 V Digital Rail:** Powers the microcontroller and digital peripherals.
-- **3.0 V Analog Rail:** Provides a dedicated low-noise supply for the ADC's analog section.
-- **2.0 V Excitation Rail:** Supplies the load cells.
-- **Battery Monitoring:** A voltage divider and switching circuit allow the MCU to monitor battery voltage.
-- **Low-Power Operation:** GPIO-controlled regulator enable signals allow selected power domains to be shut down during sleep.
+## Hardware block diagrams
 
-The separation of analog and digital power domains is intended to reduce noise coupling and improve measurement performance.
-
-## Hardware Block Diagrams
-
-### Overall System Architecture
+### Overall system architecture
 
 ![System Power and Architecture Block Diagram](docs/images/power_block.jpg)
 
-### Updated Electrical Architecture
+### Updated electrical architecture
 
 ![Updated Electrical Schematic Block Diagram](docs/images/Updated_Elec_schematic.drawio.png)
 
-## Repository Structure
+## Repository structure
 
 ```text
-PCB-Repository/
-│
-├── README.md
-│
-├── Main_PCB/
-│   ├── Main_PCB.kicad_pro
-│   ├── Main_PCB.kicad_sch
-│   ├── Main_PCB.kicad_pcb
-│   └── ...
-│
-├── docs/
-│   └── images/
-│       ├── system-block-diagram.png
-│       └── electrical-architecture.png
-│
-└── ...
+V6.1_PCBs/
+├── Readme.md
+├── Main_PCB/            KiCad project, libs/, KiCad restore backups
+├── Battery_Board_PCB/   KiCad project
+├── Schematic_pdfs/      Schematic PDF exports
+└── docs/images/         Block diagram images
 ```
 
-*The repository structure may be adjusted as additional PCB designs and supporting files are added.*
+## Opening the designs
 
-## Accessing the PCB Designs
+1. Clone the repository.
+2. Open `Main_PCB/Initial_LoadCell_Circuit.kicad_pro` or `Battery_Board_PCB/Battery_Board.kicad_pro` in KiCad 10.
+3. Review the schematic, PCB layout, footprints and design rules.
 
-1. Clone this repository:
+## Contributing
 
-   ```bash
-   git clone <repository-url>
-   ```
-
-2. Navigate to the desired PCB project folder.
-
-3. Open the `.kicad_pro` file using KiCad.
-
-4. Review the schematic, PCB layout, footprints, and associated design files.
-
-## Design Reviews & Contributions
-
-This repository is intended to support collaborative hardware development and design reviews.
-
-Please ensure that schematic, PCB layout, and associated project files are committed together when submitting updates to maintain consistency between revisions.
-
-For questions, suggested changes, or design feedback, please use the repository's GitHub Issues or Pull Requests.
+Commit schematic, PCB and project files together so revisions stay consistent. For questions or suggested changes, use GitHub Issues or Pull Requests, or add notes to [`../Review_Notes/`](../Review_Notes/).
