@@ -42,10 +42,3 @@ Each header's pin 1 is the square pad. Full signal names are on the bottom silks
 | 10 | AIN3P | SYNC_RESET |
 
 The P/N order alternates between channels (0: P,N; 1: N,P; 2: P,N; 3: N,P). Check this when wiring.
-
-`CAP` is the ADC's internal regulator output. Its 220 nF capacitor is already on the board, so leave the pin unconnected.
-
-## Notes
-
-- The Gerber folder contains only `F.Cu`, `F.Paste` and `Edge.Cuts`. There is no `B.Cu`, solder mask, silkscreen or drill file, so re-plot a complete set before sending the board for fabrication.
-- `report.txt` records absolute paths from the original author's computer and can be ignored.
