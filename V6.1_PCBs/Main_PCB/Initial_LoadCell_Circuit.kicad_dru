@@ -1,0 +1,9 @@
+(version 1)
+
+(rule "Analog track spacing"
+  (condition "A.NetClass == 'Analog' && A.Type == 'Track' && B.Type == 'Track' && B.NetClass != 'Analog'")
+  (constraint clearance (min 0.6mm)))
+
+(rule "Clock track spacing"
+  (condition "A.NetClass == 'Clock' && A.Type == 'Track' && B.Type == 'Track'")
+  (constraint clearance (min 0.3mm)))
