@@ -36,6 +36,5 @@ KiCad 10 project, 4-layer, about 88 × 66 mm.
 ## Notes
 
 - The sheet named "nRF Module" holds the ESP32-S3. The name is left over from an earlier design.
-- `Initial_LoadCell_Circuit.csv` is out of date. It is identical to the V6.1 BOM and lists parts such as NORA-B206-00B that are not in this schematic. Regenerate it before using it.
 - The `~*.lck` files in this folder are KiCad lock files created while the project was open. They are not part of the design and can be deleted.
 - Library tables use absolute paths from the original author's computer, so KiCad may warn about missing libraries.
