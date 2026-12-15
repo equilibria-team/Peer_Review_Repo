@@ -73,11 +73,11 @@ The separation of analog and digital power domains is intended to reduce noise c
 
 ### Overall System Architecture
 
-![System Power and Architecture Block Diagram](docs/images/system-block-diagram.png)
+![System Power and Architecture Block Diagram](docs/images/power_block.jpg)
 
 ### Updated Electrical Architecture
 
-![Updated Electrical Schematic Block Diagram](docs/images/electrical-architecture.png)
+![Updated Electrical Schematic Block Diagram](docs/images/Updated_Elec_schematic.drawio.png)
 
 ## Repository Structure
 
