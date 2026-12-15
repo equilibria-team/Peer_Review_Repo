@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "NRF54L15-QFAA-R") (type "KiCad") (uri "C:/Users/stuti/Downloads/NRF54L15-QFAA-R (1)/NRF54L15-QFAA-R.kicad_sym") (options "") (descr ""))
+	(lib (name "NORA-B206-00B") (type "KiCad") (uri "C:/Users/stuti/Downloads/NORA-B206-00B/NORA-B206-00B.kicad_sym") (options "") (descr ""))
+	(lib (name "EG1218") (type "KiCad") (uri "C:/Users/stuti/Downloads/EG1218/EG1218.kicad_sym") (options "") (descr ""))
+)

@@ -4463,7 +4463,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at -0.1 1.7 0)
+			(at -2.605 -0.075001 0)
 			(layer "F.SilkS")
 			(uuid "d62f7198-7ed0-4350-84da-12026f08af4a")
 			(effects
@@ -5787,7 +5787,7 @@
 		(descr "Soldered wire connection, for 2 times 0.25 mm² wires, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter")
 		(tags "connector wire 0.25sqmm")
 		(property "Reference" "J11"
-			(at 2.1 -2.12 90)
+			(at 6.7 -0.1 180)
 			(layer "F.SilkS")
 			(uuid "16f5c96e-3f78-48c4-8826-3a5e47768382")
 			(effects
@@ -7837,7 +7837,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C6"
-			(at 3.184999 0.13 180)
+			(at 0.749999 -1.695 270)
 			(layer "F.SilkS")
 			(uuid "d4d01574-6403-488a-926c-77354b61061e")
 			(effects
@@ -24256,6 +24256,30 @@
 		(layer "Edge.Cuts")
 		(uuid "a66bed42-c833-42cd-96b0-a283fe87d7d2")
 	)
+	(gr_text "LDO_3V3_D\n"
+		(at 57.2 62.7 0)
+		(layer "F.SilkS")
+		(uuid "9f257d43-cc67-4ef2-8c11-dc754ead0199")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "LDO_3V0_A"
+		(at 67.8 64.3 0)
+		(layer "F.SilkS")
+		(uuid "2a423690-5f32-4dbe-8194-05d5c297a064")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "3V3"
 		(at 70.2 54.6 0)
 		(layer "F.SilkS")
@@ -24268,10 +24292,22 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "GND"
-		(at 77.9 63.5 0)
+	(gr_text "Flash\n"
+		(at 74.9 49.8 0)
 		(layer "F.SilkS")
-		(uuid "c4ea1741-67ee-4108-aa5c-5bf03f7428e0")
+		(uuid "94f7a997-2f72-4e21-b4d8-e8a6467de772")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "nRF54L15"
+		(at 78 23.9 0)
+		(layer "F.SilkS")
+		(uuid "211e3223-44dd-4cd5-90b7-b50bfaa15d95")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -24412,6 +24448,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "ADC\n"
+		(at 46.9 58.1 90)
+		(layer "F.SilkS")
+		(uuid "50b94271-2f88-4696-8ed8-63c96549813e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "SW"
 		(at 56.8 73.4 90)
 		(layer "F.SilkS")
@@ -24428,6 +24476,42 @@
 		(at 59.3 73.4 90)
 		(layer "F.SilkS")
 		(uuid "067d4a77-5fc0-4e76-871b-de6c9759a577")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Reset\n"
+		(at 77.6 78.2 90)
+		(layer "F.SilkS")
+		(uuid "7a429545-3ba3-46da-8ec5-d34317d15ffe")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 78.3 66.7 90)
+		(layer "F.SilkS")
+		(uuid "c4ea1741-67ee-4108-aa5c-5bf03f7428e0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "PZ\n"
+		(at 78.3 70.3 90)
+		(layer "F.SilkS")
+		(uuid "3e0bc90f-186f-4f21-a7ac-67278639b9eb")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -24566,6 +24650,114 @@
 				(thickness 0.2)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "TH1"
+		(at 50.8 79.2 0)
+		(layer "B.SilkS")
+		(uuid "83d4a38a-7c72-452f-a4a1-6cbca82024c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Load A\n"
+		(at 55.9 29.6 0)
+		(layer "B.SilkS")
+		(uuid "0d8ac3c4-1d5a-420a-97b3-a9fac04077cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "PWR\n"
+		(at 60.6 77.8 0)
+		(layer "B.SilkS")
+		(uuid "89f14337-fd42-4aa0-95be-9a5cf92e6ab5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Load D"
+		(at 32.4 68.3 90)
+		(layer "B.SilkS")
+		(uuid "5641cb0f-9f9d-49fd-bc8b-35bfc24d18e0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Load B\n"
+		(at 32.5 38.1 90)
+		(layer "B.SilkS")
+		(uuid "e690a30b-abcf-4f85-8aa6-b884f05874c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Load C"
+		(at 32.7 52.8 90)
+		(layer "B.SilkS")
+		(uuid "2b379816-959d-4887-a827-074fe28d8c4b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Mode SW"
+		(at 98 32.4 90)
+		(layer "B.SilkS")
+		(uuid "5fc63ab6-24d4-4062-b51d-eaa694dfac03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "SWD Header"
+		(at 98 42.9 90)
+		(layer "B.SilkS")
+		(uuid "320ca1a2-284c-4416-84c9-87f0cf4cdf63")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "LCD Connect"
+		(at 98.1 65.8 90)
+		(layer "B.SilkS")
+		(uuid "7a0d2b7f-cdf3-4000-afc0-fdd4120291fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
 		)
 	)
 	(segment
@@ -32167,6 +32359,40 @@
 		)
 	)
 	(zone
+		(net "/Power/BAT_LEVEL")
+		(layer "In2.Cu")
+		(hatch none 0.1)
+		(priority 30000)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 69.606841 42.351738) (xy 69.748262 42.493159) (xy 70.214805 42.277164) (xy 70.102522 41.997478)
+				(xy 69.822836 41.885195)
+			)
+		)
+		(filled_polygon
+			(layer "In2.Cu")
+			(pts
+				(xy 69.833143 41.889332) (xy 70.097884 41.995616) (xy 70.104285 42.001879) (xy 70.104383 42.002115)
+				(xy 70.159611 42.139683) (xy 70.159513 42.148637) (xy 70.157026 42.152315) (xy 69.876208 42.433133)
+				(xy 69.87285 42.435477) (xy 69.755673 42.489726) (xy 69.746726 42.490092) (xy 69.742485 42.487382)
+				(xy 69.612616 42.357513) (xy 69.609189 42.34924) (xy 69.61027 42.344329) (xy 69.81817 41.895272)
+				(xy 69.824753 41.889208)
+			)
+		)
+	)
+	(zone
 		(net "3V3_D")
 		(layer "In2.Cu")
 		(uuid "50d1a0bb-f471-4ea6-9193-33665afc2768")
@@ -34035,40 +34261,6 @@
 				(xy 28.859172 22.417801) (xy 29.232301 22.368677) (xy 29.237664 22.36809) (xy 29.240136 22.367873)
 				(xy 29.243038 22.367619) (xy 29.24839 22.367268) (xy 29.628478 22.350672) (xy 29.631183 22.350585)
 				(xy 29.633887 22.350527) (xy 29.636546 22.350498) (xy 101.620952 22.350498)
-			)
-		)
-	)
-	(zone
-		(net "/Power/BAT_LEVEL")
-		(layer "In2.Cu")
-		(hatch none 0.1)
-		(priority 30000)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 69.606841 42.351738) (xy 69.748262 42.493159) (xy 70.214805 42.277164) (xy 70.102522 41.997478)
-				(xy 69.822836 41.885195)
-			)
-		)
-		(filled_polygon
-			(layer "In2.Cu")
-			(pts
-				(xy 69.833143 41.889332) (xy 70.097884 41.995616) (xy 70.104285 42.001879) (xy 70.104383 42.002115)
-				(xy 70.159611 42.139683) (xy 70.159513 42.148637) (xy 70.157026 42.152315) (xy 69.876208 42.433133)
-				(xy 69.87285 42.435477) (xy 69.755673 42.489726) (xy 69.746726 42.490092) (xy 69.742485 42.487382)
-				(xy 69.612616 42.357513) (xy 69.609189 42.34924) (xy 69.61027 42.344329) (xy 69.81817 41.895272)
-				(xy 69.824753 41.889208)
 			)
 		)
 	)

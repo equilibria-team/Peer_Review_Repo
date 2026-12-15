@@ -1759,6 +1759,19 @@
 		)
 		(uuid "a955bd4a-601b-456d-9391-fa6d8a158c10")
 	)
+	(text "Peripherals"
+		(exclude_from_sim no)
+		(at 29.464 24.13 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(thickness 0.762)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ce5d1df0-701b-4ad0-a88e-c0fbad6718fa")
+	)
 	(text "1) U6 RV-3028-C7 REAL-TIME CLOCK\n- Keeps date/time at ~45 nA so weigh-ins get timestamps; I2C address 0x52\n- RTC_INT (open drain, active low) can wake the nRF at a set time\n- R29 10k VBACKUP -> GND: datasheet rule for an unused backup input\n- EVI unused -> GND. CLKOUT unused: disable in firmware (32.768 kHz by default)"
 		(exclude_from_sim no)
 		(at 193.04 38.862 0)
