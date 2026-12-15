@@ -1,0 +1,5 @@
+Plotted to 'C:\Users\stuti\OneDrive - University of Calgary\Documents\GitHub\Capstone_PCBs\Protoboard\Protoboard\Protoboard-F_Cu.gbr'.
+Plotted to 'C:\Users\stuti\OneDrive - University of Calgary\Documents\GitHub\Capstone_PCBs\Protoboard\Protoboard\Protoboard-F_Paste.gbr'.
+Plotted to 'C:\Users\stuti\OneDrive - University of Calgary\Documents\GitHub\Capstone_PCBs\Protoboard\Protoboard\Protoboard-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\stuti\OneDrive - University of Calgary\Documents\GitHub\Capstone_PCBs\Protoboard\Protoboard\Protoboard-job.gbrjob'.
+Info: Done.
