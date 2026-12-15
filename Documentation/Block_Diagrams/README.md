@@ -26,7 +26,3 @@ More detailed view of connections and component interfaces:
 - Load-cell connections and temperature sensing
 - Power regulation and distribution
 - External peripherals, including the LCD and RTC
-
-## Note
-
-Identical copies of both images are in [`../../V6.1_PCBs/docs/images/`](../../V6.1_PCBs/docs/images/), where the V6.1 README embeds them. If you edit a diagram, update both copies.
