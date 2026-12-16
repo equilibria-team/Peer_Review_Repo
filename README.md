@@ -1,8 +1,6 @@
 # Peer Review Repository
 
-Central place for Team Equilibria's hardware designs and supporting documentation, shared so teammates and reviewers can look at current work and give feedback while it is still in progress.
-
-The project is a portable, battery-powered, wireless weighing system: four load cells read by a 24-bit ADC (ADS131M04) and a Nordic-based MCU module, powered from 4×AA cells.
+Central place for Team Equilibria's hardware designs and supporting documentation, shared so reviewers can give feedback while it is still in progress.
 
 ## Repository layout
 
@@ -32,12 +30,6 @@ Peer_Review_Repo/
 
 Software and firmware are not in this repository yet.
 
-## Where to start
-
-1. Read the [block diagrams](Documentation/Block_Diagrams/) for the system overview.
-2. Skim the PDFs in [`Documentation/`](Documentation/) for schematics and layout without opening KiCad.
-3. Open the KiCad projects in [`V6.1_PCBs/`](V6.1_PCBs/) for the full design.
-
 ## Opening the designs
 
 ```bash
@@ -54,6 +46,4 @@ Open the `.kicad_pro` file inside the board folder with **KiCad 10**. Each board
 - PCB layout, routing and signal integrity
 - Manufacturability and reliability
 
-## Feedback
-
-Write up feedback in [`Review_Notes/`](Review_Notes/), or open a GitHub Issue or Pull Request. Thank you for your help!
+Thank you for your help! :)
