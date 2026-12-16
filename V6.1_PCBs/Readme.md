@@ -15,6 +15,10 @@ For printable documentation of each board see [`../Documentation/`](../Documenta
 
 A portable, battery-powered, wireless weighing system using four load cells and a Nordic MCU module. It combines precision analog acquisition, digital processing, temperature monitoring and power management. The goal is accurate weight measurement with low-power operation and wireless communication.
 
+### Overall system architecture
+
+![System Power and Architecture Block Diagram](docs/images/power_block.jpg)
+
 ### Main components
 
 | Function | Part / description |
@@ -30,6 +34,7 @@ A portable, battery-powered, wireless weighing system using four load cells and 
 | Storage | MX25R3235F 32 Mbit SPI NOR flash |
 | Battery monitoring | Divider on the battery board (V_BAT / 3) read by the MCU |
 | User interface | Reset button, external mode switch, status LED, piezo wake input |
+
 
 ## System architecture
 
@@ -59,16 +64,6 @@ The MCU manages acquisition, processing, communication and system operation.
 - **Low power:** the analog domain is off by default and only enabled while measuring
 
 Separate analog and digital domains reduce noise coupling and improve measurement quality.
-
-## Hardware block diagrams
-
-### Overall system architecture
-
-![System Power and Architecture Block Diagram](docs/images/power_block.jpg)
-
-### Updated electrical architecture
-
-![Updated Electrical Schematic Block Diagram](docs/images/Updated_Elec_schematic.drawio.png)
 
 ## Repository structure
 
