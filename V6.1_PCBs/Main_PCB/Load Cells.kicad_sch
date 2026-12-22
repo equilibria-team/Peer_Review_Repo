@@ -1406,7 +1406,7 @@
 	)
 	(text "2V0_EXC DECOUPLING: C27-C30 100 nF, one per load-cell connector,\nplaced within a few mm of J2-J5 pin 1. Keeps cable pickup and reference noise\noff the excitation line."
 		(exclude_from_sim no)
-		(at 225.298 158.75 0)
+		(at 200.66 157.226 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1449,9 +1449,9 @@
 		)
 		(uuid "652872b9-193c-484d-b52a-851e7b0b0dd4")
 	)
-	(text "BACKUP 8.192 MHz OSCILLATOR (DNP)\nFit only if the nRF PWM clock is too jittery: Y1 SiT1602 + C26 100 nF + R19 33 ohm\nIf fitted, remove R18 so two clocks never drive CLKIN together\n8.192 MHz / 2 / 1024 = exactly 4.000 kSPS"
+	(text "BACKUP 8.192 MHz OSCILLATOR\nY1 SiT1602 + C26 100 nF + R19 33 ohm\n8.192 MHz / 2 / 1024 = exactly 4.000 kSPS"
 		(exclude_from_sim no)
-		(at 134.366 159.766 0)
+		(at 133.35 157.226 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1471,7 +1471,7 @@
 		)
 		(uuid "a269a650-f2dd-4e3f-87d9-384b93731661")
 	)
-	(text_box "Backup 8MHz Oscillator - Not populated\n"
+	(text_box "Backup 8.192 MHz Oscillator"
 		(exclude_from_sim no)
 		(at 133.35 118.11 0)
 		(size 58.42 34.29)

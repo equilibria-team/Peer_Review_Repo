@@ -4998,7 +4998,7 @@
 		)
 		(uuid "e83ae678-6d2a-4672-a5c7-7a906f49645c")
 	)
-	(text "MCU Subsystem - nRF54L15 "
+	(text "MCU Subsystem - nRF52840"
 		(exclude_from_sim no)
 		(at 24.892 26.924 0)
 		(effects

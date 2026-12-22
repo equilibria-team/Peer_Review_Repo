@@ -1345,7 +1345,7 @@
 		)
 		(uuid "69ebf317-0bdd-4492-a839-f27d8e9f39c2")
 	)
-	(text "May need to switch to Buck-boost = more research needed"
+	(text ""
 		(exclude_from_sim no)
 		(at 115.57 31.75 0)
 		(effects

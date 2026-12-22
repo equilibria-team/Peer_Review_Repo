@@ -51,7 +51,7 @@
 		)
 		(uuid "9f0db3f1-9a6c-4e85-8fe0-c94d836abafd")
 	)
-	(text "The nrF54L15 is the central \nMCU controlling all the peripherals, \nalso the WiFi antenna module"
+	(text "The nrF52840 is the central \nMCU controlling all the peripherals, \nalso the WiFi antenna module"
 		(exclude_from_sim no)
 		(at 117.094 40.132 0)
 		(effects
