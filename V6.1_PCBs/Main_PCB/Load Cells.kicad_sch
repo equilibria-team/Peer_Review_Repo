@@ -1722,12 +1722,6 @@
 		(uuid "906e9be2-8ed3-4529-99d5-75f2f9ac938d")
 	)
 	(junction
-		(at 175.26 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9abe4b07-bb6a-420a-a522-a90694cc5fad")
-	)
-	(junction
 		(at 87.63 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1969,26 +1963,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 144.78) (xy 175.26 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22716327-4102-4169-9317-9a0949a74ec3")
-	)
-	(wire
-		(pts
-			(xy 175.26 134.62) (xy 175.26 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2374973c-08d6-4f66-8bf7-0f7baa00117d")
-	)
-	(wire
-		(pts
 			(xy 143.51 127) (xy 143.51 134.62)
 		)
 		(stroke
@@ -2129,7 +2103,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 134.62) (xy 180.34 134.62)
+			(xy 173.99 134.62) (xy 180.34 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3029,16 +3003,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 134.62) (xy 175.26 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5c071d4-6042-4e1f-8fa9-c8d97620019b")
-	)
-	(wire
-		(pts
 			(xy 64.77 41.91) (xy 71.12 41.91)
 		)
 		(stroke
@@ -3726,17 +3690,6 @@
 			(justify left)
 		)
 		(uuid "fc7d92e9-a27c-462e-9df0-afded9fdd42c")
-	)
-	(hierarchical_label "CLK_PWM"
-		(shape input)
-		(at 175.26 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ffe7e93e-21fc-4d5b-b96e-c1873e3620cd")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -9605,118 +9558,6 @@
 			(project "Initial_LoadCell_Circuit"
 				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/165cb33b-1e36-436f-b58a-511487dbd741"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 175.26 140.97 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "edc7442c-6c24-4aad-b05e-3d5a3b114009")
-		(property "Reference" "R18"
-			(at 179.578 141.224 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "33"
-			(at 177.546 140.97 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 177.038 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 175.26 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 175.26 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PARTREV" ""
-			(at 175.26 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "STANDARD" ""
-			(at 175.26 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7b93776-68b1-46d0-89db-98c571a7a28d")
-		)
-		(pin "2"
-			(uuid "439e9256-dea4-49d5-a406-d0e9f42a3f79")
-		)
-		(instances
-			(project "Initial_LoadCell_Circuit"
-				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/165cb33b-1e36-436f-b58a-511487dbd741"
-					(reference "R18")
 					(unit 1)
 				)
 			)
