@@ -104,6 +104,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 96.52) (xy 161.29 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f88c168-298f-4d48-835f-542874c334c0")
+	)
+	(wire
+		(pts
 			(xy 147.32 80.01) (xy 161.29 80.01)
 		)
 		(stroke
@@ -390,7 +400,7 @@
 	)
 	(sheet
 		(at 161.29 49.53)
-		(size 24.13 44.45)
+		(size 24.13 50.165)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -416,7 +426,7 @@
 			)
 		)
 		(property "Sheetfile" "Display, RTC, thermistor.kicad_sch"
-			(at 161.29 94.5646 0)
+			(at 161.29 100.2796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -539,6 +549,16 @@
 		(pin "TH_AIN" output
 			(at 161.29 91.44 180)
 			(uuid "afaad061-7c24-4b5c-bc82-61b656da8cfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_PWR_EN" input
+			(at 161.29 96.52 180)
+			(uuid "f18c4c21-cf1f-4f5d-a373-5190c9cc674d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -800,6 +820,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "LCD_PWR_EN" output
+			(at 147.32 96.52 0)
+			(uuid "02d0d75f-f321-4412-8aca-403ff322c337")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

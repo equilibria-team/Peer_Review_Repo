@@ -638,7 +638,7 @@
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": true,
+      "sort_asc": false,
       "sort_field": "Reference"
     },
     "bus_aliases": {},
@@ -682,7 +682,7 @@
         "uuid": "fe83c920-31ef-4012-9419-68e3a7df63ea"
       }
     ],
-    "used_designators": "SW2",
+    "used_designators": "SW2,#PWR7,D1",
     "variants": []
   },
   "sheets": [

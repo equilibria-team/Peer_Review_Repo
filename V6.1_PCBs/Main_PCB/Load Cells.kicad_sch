@@ -9619,7 +9619,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "edc7442c-6c24-4aad-b05e-3d5a3b114009")
 		(property "Reference" "R18"
 			(at 179.578 141.224 90)

@@ -687,6 +687,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:PTVS7V5Z1USK"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PTVS7V5Z1USK"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:Nexperia_DSN1608-2_1.6x0.8mm"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS7V5Z1USK.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "7.5V, 2200W TVS unidirectional diode, DSN1608-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TVS diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*DSN1608?2*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PTVS7V5Z1USK_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PTVS7V5Z1USK_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Reference_Voltage:REF3020"
 			(pin_names
 				(offset 0.254)
@@ -1464,16 +1629,22 @@
 		(uuid "42f8fa52-d624-409b-957a-cc1be2f2bc6f")
 	)
 	(junction
+		(at 40.64 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77d34b9a-5719-4175-8db9-1f342e993864")
+	)
+	(junction
 		(at 162.56 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c30b15d-8007-4cbe-8ca2-4d0ea36b987d")
 	)
 	(junction
-		(at 52.07 45.72)
+		(at 48.26 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8625c4a4-1897-4722-883a-ae7d001333d5")
+		(uuid "95be3663-05db-47d8-96cf-ecd6d761203c")
 	)
 	(junction
 		(at 182.88 44.45)
@@ -1579,6 +1750,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 45.72) (xy 57.15 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59488ecb-e0e2-457f-9f9f-d9a7a414b301")
+	)
+	(wire
+		(pts
 			(xy 118.11 44.45) (xy 130.81 44.45)
 		)
 		(stroke
@@ -1606,16 +1787,6 @@
 			(type default)
 		)
 		(uuid "5c6edfa4-dcba-4271-8aac-8db546f0da21")
-	)
-	(wire
-		(pts
-			(xy 48.26 45.72) (xy 52.07 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66d7589e-e7e6-4a30-8b2d-242b8af5ca78")
 	)
 	(wire
 		(pts
@@ -1656,6 +1827,16 @@
 			(type default)
 		)
 		(uuid "804ba3b4-5f47-4b62-872c-f8b1dd7a7e07")
+	)
+	(wire
+		(pts
+			(xy 40.64 40.64) (xy 41.91 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f6965d5-6c66-49f2-8193-bfc88e9cf12c")
 	)
 	(wire
 		(pts
@@ -1719,7 +1900,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 45.72) (xy 57.15 45.72)
+			(xy 40.64 45.72) (xy 48.26 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1759,6 +1940,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 40.64) (xy 69.85 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b196339b-a479-4293-9eca-97ec4a049a28")
+	)
+	(wire
+		(pts
 			(xy 165.1 44.45) (xy 182.88 44.45)
 		)
 		(stroke
@@ -1776,6 +1967,26 @@
 			(type default)
 		)
 		(uuid "c91b4385-6e6c-4976-af6f-ce158c154a94")
+	)
+	(wire
+		(pts
+			(xy 40.64 40.64) (xy 40.64 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de1ba8c8-e4f5-4fa0-ad04-633397291fdb")
+	)
+	(wire
+		(pts
+			(xy 40.64 45.72) (xy 39.37 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de3533cd-d323-419d-9595-48a52addee12")
 	)
 	(wire
 		(pts
@@ -1798,7 +2009,7 @@
 		(uuid "2d2bbd02-8dab-4628-9cb1-d2d9200814fc")
 	)
 	(label "VBAT_SW"
-		(at 48.26 45.72 180)
+		(at 39.37 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2434,7 +2645,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_EH_S3B-EH_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal"
 			(at 62.23 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2868,6 +3079,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:PTVS7V5Z1USK")
+		(at 45.72 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6cfcb98f-09de-421e-be40-27faf82df05f")
+		(property "Reference" "D1"
+			(at 50.038 36.576 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PTVS7V5Z1USK"
+			(at 55.88 38.862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:Nexperia_DSN1608-2_1.6x0.8mm"
+			(at 45.72 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS7V5Z1USK.pdf"
+			(at 45.72 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "7.5V, 2200W TVS unidirectional diode, DSN1608-2"
+			(at 45.72 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe57e490-439b-4c7a-9662-b1c4eee5105e")
+		)
+		(pin "2"
+			(uuid "6d88e684-51c0-43ae-92b2-116bff8c93d1")
+		)
+		(instances
+			(project "Initial_LoadCell_Circuit"
+				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/f053a41c-3553-45b9-9d68-717a4d23bfa2"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 54.61 93.98 270)
 		(unit 1)
@@ -3063,7 +3353,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 52.07 45.72 0)
+		(at 48.26 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3071,10 +3361,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "77b9584c-9d96-42de-b91d-500cc9602185")
 		(property "Reference" "#FLG01"
-			(at 52.07 43.815 0)
+			(at 48.26 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3085,7 +3374,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 52.07 40.64 0)
+			(at 54.61 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3095,7 +3384,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 45.72 0)
+			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3106,7 +3395,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 45.72 0)
+			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +3406,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 52.07 45.72 0)
+			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3433,7 +3722,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "2.2uF"
 			(at 76.2 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3520,6 +3809,84 @@
 			(project "Initial_LoadCell_Circuit"
 				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/f053a41c-3553-45b9-9d68-717a4d23bfa2"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 69.85 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9008d084-4fe0-42a9-ad84-acda7b82d9f2")
+		(property "Reference" "#PWR09"
+			(at 69.85 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1302671-4dbb-4652-9461-6e9662a43daa")
+		)
+		(instances
+			(project "Initial_LoadCell_Circuit"
+				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/f053a41c-3553-45b9-9d68-717a4d23bfa2"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)

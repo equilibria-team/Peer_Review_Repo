@@ -5012,6 +5012,12 @@
 		(uuid "e9eb3b86-60fd-44d3-8501-8b229ac5c78d")
 	)
 	(junction
+		(at 153.67 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b5bd48d-94fc-4ae2-a7e2-8c9288261e8b")
+	)
+	(junction
 		(at 63.5 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5099,13 +5105,9 @@
 		(at 58.42 123.19)
 		(uuid "d957866f-29c1-461d-8e2e-ff2900eb8c93")
 	)
-	(no_connect
-		(at 55.88 115.57)
-		(uuid "fbec1685-bb5c-48bc-b760-9d5a4bb89395")
-	)
 	(wire
 		(pts
-			(xy 125.73 66.04) (xy 115.57 66.04)
+			(xy 158.75 66.04) (xy 153.67 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5172,6 +5174,16 @@
 			(type default)
 		)
 		(uuid "19d28765-af35-49e4-92ee-7d06327b968a")
+	)
+	(wire
+		(pts
+			(xy 153.67 66.04) (xy 115.57 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c12bc8e-d492-40fe-8f9b-dc53889fa5d9")
 	)
 	(wire
 		(pts
@@ -5855,6 +5867,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 66.04) (xy 153.67 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f551bf33-77c7-4a79-8d35-67de87691c61")
+	)
+	(wire
+		(pts
 			(xy 125.73 73.66) (xy 115.57 73.66)
 		)
 		(stroke
@@ -5963,7 +5985,7 @@
 		)
 		(uuid "66ccf3e6-3bac-4954-bb38-b361d1833ad0")
 	)
-	(label "SWDCLK"
+	(label "SWDIO"
 		(at 55.88 83.82 180)
 		(effects
 			(font
@@ -5993,7 +6015,7 @@
 		)
 		(uuid "ab825ed5-8472-4742-b7bb-70362c62f021")
 	)
-	(label "SWDIO"
+	(label "SWDCLK"
 		(at 55.88 86.36 180)
 		(effects
 			(font
@@ -6148,6 +6170,17 @@
 		)
 		(uuid "4cce9739-8f98-4c77-8d90-fe16146aea63")
 	)
+	(hierarchical_label "LCD_PWR_EN"
+		(shape output)
+		(at 55.88 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "603759b9-7978-45fb-8162-b594d615d1a8")
+	)
 	(hierarchical_label "LDOA_EN"
 		(shape input)
 		(at 125.73 111.76 0)
@@ -6183,7 +6216,7 @@
 	)
 	(hierarchical_label "BAT_LEVEL"
 		(shape input)
-		(at 125.73 66.04 0)
+		(at 158.75 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7374,6 +7407,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 153.67 74.93 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4bf77b54-fcf1-44b5-b82e-0c1595b34849")
+		(property "Reference" "#PWR074"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 153.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6dce4121-d7a2-4d85-beb5-fcc010cee669")
+		)
+		(instances
+			(project "Initial_LoadCell_Circuit"
+				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/de732a99-3766-4548-83f4-735cbc28767b"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "E73-2G4M08S1C:E73-2G4M08S1C")
 		(at 83.82 76.2 0)
 		(unit 1)
@@ -7697,7 +7809,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2.2K"
 			(at 240.03 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8502,6 +8614,121 @@
 			(project "Initial_LoadCell_Circuit"
 				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/de732a99-3766-4548-83f4-735cbc28767b"
 					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 153.67 71.12 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8217593a-d690-4e18-8388-b546aa241b86")
+		(property "Reference" "C45"
+			(at 146.558 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 146.05 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 152.7048 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 153.67 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 153.67 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARTREV" ""
+			(at 153.67 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "STANDARD" ""
+			(at 153.67 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5da784b5-3a56-48f0-8e21-3acb8a00e015")
+		)
+		(pin "2"
+			(uuid "8a6e829e-c4bb-461b-b08a-dcf6f640e1f2")
+		)
+		(instances
+			(project "Initial_LoadCell_Circuit"
+				(path "/b74204d0-0ae0-406d-b883-7dada2441dcb/de732a99-3766-4548-83f4-735cbc28767b"
+					(reference "C45")
 					(unit 1)
 				)
 			)

@@ -692,207 +692,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LED"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Light emitting diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LED_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1016,6 +815,171 @@
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:PTVS5V0Z1USK"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PTVS5V0Z1USK"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:Nexperia_DSN1608-2_1.6x0.8mm"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0Z1USK.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "5V, 1200W TVS unidirectional diode, DSN1608-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TVS diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*DSN1608?2*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PTVS5V0Z1USK_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PTVS5V0Z1USK_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1850,7 +1814,7 @@
 	)
 	(text "POWER SWITCH, LED, BOARD CONNECTOR\nSW2A (one half of a DPDT, SW2B unused): V_BATTERY -> VBAT_SW when ON, pin 1 to GND in the OFF position\n- VBAT_SW feeds the main board through J2; with SW2 OFF the main board is fully unpowered (0 uA)\n- Battery divider R3/R2 sits BEFORE the switch: BAT_LEVEL stays valid and still draws 2 uA when OFF\nD1 power LED, always on whenever SW2 is ON:\n I = (V_BAT - Vf) / R26 = (6.0 V - 2.0 V) / 4.7k = ~0.85 mA (Vf assumed 2.0 V)\nJ2 to main board (Conn_01x03): 3 = VBAT_SW | 2 = BAT_LEVEL | 1 = GND"
 		(exclude_from_sim no)
-		(at 125.222 114.3 0)
+		(at 125.476 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1875,7 +1839,7 @@
 	(text_box "Controls & Indicators"
 		(exclude_from_sim no)
 		(at 125.73 38.735 0)
-		(size 66.04 64.77)
+		(size 66.04 46.99)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1894,7 +1858,7 @@
 	)
 	(text_box "Battery Input\n"
 		(exclude_from_sim no)
-		(at 29.21 40.64 0)
+		(at 27.305 40.64 0)
 		(size 81.28 58.42)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1947,16 +1911,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3fba0b2-0310-4eb6-b115-27ff7c525278")
-	)
-	(wire
-		(pts
-			(xy 179.07 74.93) (xy 179.07 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c943125-79e8-4257-9a27-3c0d93701619")
 	)
 	(wire
 		(pts
@@ -2020,16 +1974,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 93.98) (xy 149.86 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f491ade-676e-452b-aba6-56d20ab1bb38")
-	)
-	(wire
-		(pts
 			(xy 82.55 58.42) (xy 82.55 62.23)
 		)
 		(stroke
@@ -2050,13 +1994,13 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 93.98) (xy 149.86 93.98)
+			(xy 152.4 68.58) (xy 157.48 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "53362026-e21a-44d2-aa95-1c5f58afbf95")
+		(uuid "4bb01c73-6f88-4836-9ad4-20e61f026340")
 	)
 	(wire
 		(pts
@@ -2090,13 +2034,23 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 95.25) (xy 156.21 95.25)
+			(xy 149.86 73.66) (xy 157.48 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7092770c-e029-4cf5-99fb-a508b738c786")
+	)
+	(wire
+		(pts
+			(xy 152.4 66.04) (xy 152.4 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75fe0911-ac19-4d32-bb35-5fe12b15a634")
 	)
 	(wire
 		(pts
@@ -2110,16 +2064,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 73.66) (xy 151.13 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eaa3464-cbd8-47f6-8a4a-0d8324e2aee2")
-	)
-	(wire
-		(pts
 			(xy 147.32 54.61) (xy 147.32 53.34)
 		)
 		(stroke
@@ -2127,16 +2071,6 @@
 			(type default)
 		)
 		(uuid "8b729b08-9cb3-4817-9231-df74335ef513")
-	)
-	(wire
-		(pts
-			(xy 148.59 90.17) (xy 156.21 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8da4fa50-55bc-4d91-86ec-4b27fc10cf27")
 	)
 	(wire
 		(pts
@@ -2150,13 +2084,23 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 92.71) (xy 156.21 92.71)
+			(xy 204.47 58.42) (xy 204.47 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b3bad6be-220a-4e7a-968d-e4b7ab32ce4e")
+		(uuid "a237d589-52f2-410e-b6cb-c86dd625fc02")
+	)
+	(wire
+		(pts
+			(xy 204.47 72.39) (xy 204.47 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a89da467-8082-4258-9565-54dedc01589a")
 	)
 	(wire
 		(pts
@@ -2170,7 +2114,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 96.52) (xy 148.59 95.25)
+			(xy 149.86 74.93) (xy 149.86 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2187,16 +2131,6 @@
 			(type default)
 		)
 		(uuid "c7ed26ea-6bcd-487b-bc88-26a5e612931d")
-	)
-	(wire
-		(pts
-			(xy 166.37 73.66) (xy 179.07 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb9a7d3a-0179-4a89-b109-c9adab5b3ec5")
 	)
 	(wire
 		(pts
@@ -2218,6 +2152,26 @@
 		)
 		(uuid "e32e20dc-de40-4828-a13f-957dcd6ffad9")
 	)
+	(wire
+		(pts
+			(xy 147.32 71.12) (xy 157.48 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4b62899-4777-4979-89b8-23149738244f")
+	)
+	(label "VBAT_SW"
+		(at 204.47 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0aa8fada-7c57-4706-91fc-3581921efc6d")
+	)
 	(label "VBAT_SW"
 		(at 168.91 50.8 0)
 		(effects
@@ -2229,7 +2183,7 @@
 		(uuid "5c5e7584-a0e2-4750-90cf-69633a5cb2e6")
 	)
 	(label "VBAT_SW"
-		(at 148.59 90.17 180)
+		(at 152.4 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2248,18 +2202,8 @@
 		)
 		(uuid "8af9f3a4-0714-4723-92fd-c8b018dd2ae1")
 	)
-	(label "VBAT_SW"
-		(at 147.32 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "be1e0a1f-7a03-4185-8774-700c3612ab62")
-	)
 	(label "BAT_LEVEL"
-		(at 148.59 93.98 180)
+		(at 147.32 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2368,7 +2312,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 148.59 96.52 0)
+		(at 149.86 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2379,7 +2323,7 @@
 		(fields_autoplaced yes)
 		(uuid "0ff7d196-8f74-453b-933c-cc6009e77a97")
 		(property "Reference" "#PWR06"
-			(at 148.59 102.87 0)
+			(at 149.86 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2390,7 +2334,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 101.6 0)
+			(at 149.86 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2400,7 +2344,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 96.52 0)
+			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2411,7 +2355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 96.52 0)
+			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2422,7 +2366,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 96.52 0)
+			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2546,7 +2490,7 @@
 				)
 			)
 		)
-		(property "Value" "AO3401A"
+		(property "Value" "AO3407A"
 			(at 69.85 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2694,7 +2638,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 161.29 92.71 180)
+		(at 162.56 71.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2704,7 +2648,7 @@
 		(dnp no)
 		(uuid "43f7609b-ab99-45dc-a9cb-a2d17b249b4f")
 		(property "Reference" "J2"
-			(at 163.83 93.472 0)
+			(at 165.1 71.882 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2714,7 +2658,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 169.926 90.932 0)
+			(at 171.196 69.342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2723,8 +2667,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Horizontal"
-			(at 161.29 92.71 0)
+		(property "Footprint" "JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal"
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +2679,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 92.71 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2746,7 +2690,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 161.29 92.71 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2769,6 +2713,84 @@
 			(project "Battery_Board"
 				(path "/fe83c920-31ef-4012-9419-68e3a7df63ea"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 77.47 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45007bbe-fb59-4e02-8ec8-6a490dbc14c2")
+		(property "Reference" "#PWR07"
+			(at 204.47 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 204.47 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41787493-77ef-493c-922e-c2e9646ca14c")
+		)
+		(instances
+			(project "Battery_Board"
+				(path "/fe83c920-31ef-4012-9419-68e3a7df63ea"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3091,97 +3113,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 162.56 73.66 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "68627c8f-0edb-431b-90fc-b06c05d972df")
-		(property "Reference" "D1"
-			(at 164.1475 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 164.1475 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 162.56 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 162.56 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 162.56 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d012aa14-c8e2-466b-90d7-41a57c50b62f")
-		)
-		(pin "1"
-			(uuid "4ab739bb-cbf9-449b-802b-45be355e3331")
-		)
-		(instances
-			(project "Battery_Board"
-				(path "/fe83c920-31ef-4012-9419-68e3a7df63ea"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 82.55 58.42 0)
 		(unit 1)
@@ -3352,8 +3283,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 154.94 73.66 270)
+		(lib_id "Diode:PTVS5V0Z1USK")
+		(at 204.47 68.58 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3361,32 +3292,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "923b420b-6d55-4bba-9411-e1b38c148282")
-		(property "Reference" "R26"
-			(at 153.6699 71.12 0)
+		(uuid "74f34ff6-442b-4110-a058-3353b5f93763")
+		(property "Reference" "D1"
+			(at 197.866 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "4.7K"
-			(at 156.2099 71.12 0)
+		(property "Value" "PTVS5V0Z1USK"
+			(at 200.66 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 154.94 71.882 90)
+		(property "Footprint" "Diode_SMD:Nexperia_DSN1608-2_1.6x0.8mm"
+			(at 200.025 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3396,8 +3324,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 154.94 73.66 0)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0Z1USK.pdf"
+			(at 204.47 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3407,8 +3335,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 154.94 73.66 0)
+		(property "Description" "5V, 1200W TVS unidirectional diode, DSN1608-2"
+			(at 204.47 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3419,15 +3347,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "60a6a956-a678-4515-8b4a-d1cc989f902b")
+			(uuid "14a6856a-0bff-4e6f-aab8-6ffaad9714a0")
 		)
 		(pin "1"
-			(uuid "4dd23083-690e-4441-80dc-de7afde9a50a")
+			(uuid "9ba403d2-217f-4d24-a826-222e4df2843e")
 		)
 		(instances
 			(project "Battery_Board"
 				(path "/fe83c920-31ef-4012-9419-68e3a7df63ea"
-					(reference "R26")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -3865,7 +3793,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 41.91 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3908,84 +3836,6 @@
 			(project "Battery_Board"
 				(path "/fe83c920-31ef-4012-9419-68e3a7df63ea"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 179.07 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f943ac95-9060-409e-8feb-00a784f14b00")
-		(property "Reference" "#PWR07"
-			(at 179.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 179.07 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "422c03f2-63a1-4149-9e62-69de1c5e6247")
-		)
-		(instances
-			(project "Battery_Board"
-				(path "/fe83c920-31ef-4012-9419-68e3a7df63ea"
-					(reference "#PWR07")
 					(unit 1)
 				)
 			)
