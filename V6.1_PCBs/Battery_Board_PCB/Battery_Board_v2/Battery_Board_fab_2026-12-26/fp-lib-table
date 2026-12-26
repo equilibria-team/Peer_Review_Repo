@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "equilibria_logo") (type "KiCad") (uri "C:/Users/stuti/OneDrive - University of Calgary/Documents/GitHub/Capstone_PCBs/v6_Updated_nRF/libs/equilibria_logo.pretty") (options "") (descr ""))
+	(lib (name "Battery_Board_PCB") (type "KiCad") (uri "C:/Users/stuti/OneDrive - University of Calgary/Documents/GitHub/Peer_Review_Repo/V6.1_PCBs/Battery_Board_PCB") (options "") (descr ""))
+	(lib (name "Main_PCB_rerouted") (type "KiCad") (uri "C:/Users/stuti/OneDrive - University of Calgary/Documents/GitHub/Peer_Review_Repo/V6.1_PCBs/Main_PCB_v2/Main_PCB_rerouted") (options "") (descr ""))
+	(lib (name "libs") (type "KiCad") (uri "C:/Users/stuti/OneDrive - University of Calgary/Documents/GitHub/Peer_Review_Repo/V6.1_PCBs/Main_PCB/libs") (options "") (descr ""))
+)
