@@ -2645,7 +2645,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal"
 			(at 62.23 48.26 0)
 			(hide yes)
 			(show_name no)
