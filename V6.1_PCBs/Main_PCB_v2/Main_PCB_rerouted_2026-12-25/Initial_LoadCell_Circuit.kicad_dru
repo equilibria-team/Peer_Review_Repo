@@ -1,0 +1,17 @@
+(version 1)
+
+# Keep load-cell, ADC-input and analog sense traces away from digital traces.
+# GND and power rails (netclass Power) are exempt: running beside ground is what we want.
+(rule "Analog track spacing"
+  (condition "A.NetClass == 'Analog' && A.Type == 'Track' && B.Type == 'Track' && B.NetClass != 'Analog' && B.NetClass != 'Power'")
+  (constraint clearance (min 0.6mm)))
+
+(rule "Clock track spacing"
+  (condition "A.NetClass == 'Clock' && A.Type == 'Track' && B.Type == 'Track' && B.NetClass != 'Power'")
+  (constraint clearance (min 0.3mm)))
+
+# TH_AIN and BAT_LEVEL are slow DC sense lines with RC filtering at the MCU pin
+# (C31 and C45), so 0.3 mm from digital traces is enough. Later rules take priority.
+(rule "Slow analog sense spacing"
+  (condition "A.Type == 'Track' && B.Type == 'Track' && (A.NetName == '/Peripherals/TH_AIN' || A.NetName == '/Power/BAT_LEVEL') && B.NetClass != 'Analog' && B.NetClass != 'Power'")
+  (constraint clearance (min 0.3mm)))
